@@ -65,13 +65,9 @@ After assessment, if progress is disproportionately slow for the task's scope **
 
 Each escalation, including an effort-only increase, is a **fresh attempt of the whole original task**. The main or coordinator decides promotion and rollback scope, stops the prior worker, and confirms quiescence of active writers. The assigned worker rolls back only that attempt's task-owned edits, added files, and relevant derived artifacts, verifying restoration to the same pre-first-attempt baseline. Preserve user and peer changes; never reset the whole workspace. If full restoration cannot be verified, do not launch the next attempt until overlap is resolved. Reassign the entire original task, role, criteria, and validation at exactly the next rung.
 
-Preserve history and failure evidence outside rollback, but use failed output only diagnostically: recreate and validate the implementation afresh without accepting partial failed work. Promotion affects this task only. At every model change set destination effort explicitly; do not silently skip a rung or substitute a variant. The normal automatic ladder ends at `gpt-6-astra:xhigh`.
+Preserve history and failure evidence outside rollback, but use failed output only diagnostically: recreate and validate the implementation afresh without accepting partial failed work. Promotion affects this task only. At every model change set destination effort explicitly; do not silently skip a rung or substitute a variant.
 
 If the exact model or effort is unavailable on the active host, report the limitation through the communicator and resolve it as a blocker. Do not claim unsupported settings or silently fall back.
-
-### Exceptional use of `gpt-6-astra` at `max` or above
-
-Never launch, resume, or upgrade a `gpt-6-astra` subagent to `max` or higher unless both conditions are satisfied: the user explicitly requests that model and effort for the intended work, and after that request the user confirms the exact model, effort, and task once more. Silence, inherited settings, another agent's recommendation, or general delegation authorization do not satisfy either condition.
 
 ## Focused delegation and integration
 

@@ -58,9 +58,7 @@ Every new subagent task starts at `gpt-6-luna:max` regardless of its parent mode
 The exact normal ladder is:
 
 ```text
-gpt-6-luna:max -> gpt-6.1-sol:medium -> gpt-6.1-sol:xhigh
-  -> gpt-6.1-sol:max -> gpt-6-astra:high
-  -> gpt-6-astra:xhigh
+gpt-6-luna:max -> gpt-6.2-sol:max -> gpt-6.3-astra:xhigh -> gpt-6.3-astra:max
 ```
 
 After assessment, if progress is disproportionately slow for the task's scope **or** work-product quality is insufficient against assigned criteria, escalate exactly one rung. Either finding independently requires the next rung. First resolve missing inputs, decisions, ambiguous specifications, dependency waits, tool failures, build waits, or service delays as blockers rather than model-quality problems.
